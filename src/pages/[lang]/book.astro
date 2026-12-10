@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import FormShell from '../../components/FormShell.astro';
+import { langs, ui, type Lang } from '../../i18n/ui';
+import { forms } from '../../i18n/forms';
+export function getStaticPaths() { return langs.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const t = ui[lang]; const f = forms[lang];
+---
+<Base lang={lang} title={f.book.title} description={f.book.lead} path="book/">
+  <FormShell label={t.work.label} title={f.book.title} lead={f.book.lead} points={f.book.points}>
+    <form name="session" method="POST" action={`/${lang}/thanks/`} data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="session" />
+      <input type="hidden" name="language" value={lang} />
+      <p class="hp"><label>Leave empty <input name="bot-field" /></label></p>
+      <label>{f.name} <input name="name" required autocomplete="name" /></label>
+      <label>{f.email} <input type="email" name="email" required autocomplete="email" /></label>
+      <label>{f.book.time} <input name="availability" placeholder={f.book.timeHint} /></label>
+      <fieldset style="border:0;padding:0;margin:0;display:grid;gap:.45rem">
+        <legend style="font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem">{f.book.format}</legend>
+        <div class="radios">
+          <label><input type="radio" name="format" value="online" checked /> {f.book.online}</label>
+          <label><input type="radio" name="format" value="in-person" /> {f.book.inPerson}</label>
+        </div>
+      </fieldset>
+      <label>{f.book.message} <textarea name="message" placeholder={f.book.messageHint}></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required /> {f.consent}</label>
+      <button class="btn" type="submit">{t.work.cta}</button>
+    </form>
+  </FormShell>
+</Base>

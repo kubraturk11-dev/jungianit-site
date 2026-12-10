@@ -1,0 +1,14 @@
+---
+// Fallback for "/" when Netlify's language redirect doesn't apply (e.g. local dev).
+---
+<!doctype html>
+<html><head>
+  <meta charset="utf-8" />
+  <meta http-equiv="refresh" content="0; url=/en/" />
+  <script is:inline>
+    const supported = ['tr', 'en', 'de', 'fr', 'pt', 'es'];
+    const pick = (navigator.languages || [navigator.language]).map((l) => l.slice(0, 2).toLowerCase()).find((l) => supported.includes(l)) || 'en';
+    location.replace('/' + pick + '/');
+  </script>
+  <title>Jungian.it</title>
+</head><body></body></html>

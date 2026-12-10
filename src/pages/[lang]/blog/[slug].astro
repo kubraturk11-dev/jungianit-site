@@ -1,0 +1,51 @@
+---
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { langs, ui, locales } from '../../../i18n/ui';
+import { published } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of langs) {
+    for (const post of await published(lang)) paths.push({ params: { lang, slug: post.slug }, props: { post } });
+  }
+  return paths;
+}
+const { post } = Astro.props;
+const t = ui[post.lang];
+const { Content } = await render(post);
+const date = post.data.date.toLocaleDateString(locales[post.lang], { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base lang={post.lang} title={post.data.title} description={post.data.description} path={`blog/${post.slug}/`}>
+  <div class="progress" id="progress"></div>
+  <article class="container post">
+    <a class="back" href={`/${post.lang}/blog/`}>← {t.blog.back}</a>
+    <p class="label">{date}</p>
+    <h1>{post.data.title}</h1>
+    <p class="desc">{post.data.description}</p>
+    <div class="sep" aria-hidden="true">☽ ✦ ☉</div>
+    <div class="prose"><Content /></div>
+  </article>
+</Base>
+<script>
+  const bar = document.getElementById('progress')!;
+  addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+  }, { passive: true });
+</script>
+<style>
+  .progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; background: var(--gold); transform-origin: left; transform: scaleX(0); z-index: 60; box-shadow: 0 0 10px var(--gold); }
+  .post { max-width: 46rem; padding: 10rem 0 8rem; animation: in 1.2s var(--ease); }
+  @keyframes in { from { opacity: 0; transform: translateY(30px); } }
+  .back { font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; color: var(--muted); display: inline-block; margin-bottom: 2.5rem; }
+  .back:hover { color: var(--gold); }
+  h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin: 1rem 0; }
+  .desc { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: var(--muted); }
+  .sep { text-align: center; color: var(--gold); letter-spacing: 1.5em; margin: 3rem 0; }
+  .prose { font-size: 1.12rem; }
+  .prose :global(h2) { font-size: 2.2rem; margin: 3rem 0 1rem; }
+  .prose :global(p) { color: #ddd3c3; }
+  .prose :global(blockquote) { margin: 2.5rem 0; padding: .5rem 0 .5rem 1.8rem; border-left: 2px solid var(--gold); font-family: var(--serif); font-style: italic; font-size: 1.6rem; color: var(--gold-2); }
+  .prose :global(a) { color: var(--gold-2); border-bottom: 1px solid currentColor; }
+</style>

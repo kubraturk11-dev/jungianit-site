@@ -1,0 +1,40 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostCard from '../../../components/PostCard.astro';
+import NextPost from '../../../components/NextPost.astro';
+import { langs, ui, type Lang } from '../../../i18n/ui';
+import { published, upcoming } from '../../../lib/posts';
+
+export function getStaticPaths() {
+  return langs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui[lang];
+const posts = await published(lang);
+const next = (await upcoming(lang))[0];
+---
+<Base lang={lang} title={t.nav.blog} path="blog/">
+  <section class="section head">
+    <div class="container">
+      <span class="label fade">{t.blog.label}</span>
+      <h1 class="fade" style="--d:.15s">{t.blog.title}</h1>
+      <div class="orb" aria-hidden="true"></div>
+    </div>
+  </section>
+  <section class="container list">
+    {next && <NextPost post={next} />}
+    {posts.length ? <div class="grid">{posts.map((p, i) => <PostCard post={p} i={i % 3} />)}</div> : <p class="lead">{t.blog.empty}</p>}
+  </section>
+</Base>
+<style>
+  .head { padding-top: 10rem; padding-bottom: 3rem; position: relative; overflow: hidden; }
+  h1 { font-size: clamp(3rem, 8vw, 6rem); margin-top: 1rem; }
+  .fade { opacity: 0; animation: f 1.1s var(--ease) forwards; animation-delay: var(--d, 0s); }
+  @keyframes f { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  .orb { position: absolute; right: -6rem; top: 4rem; width: 26rem; height: 26rem; border-radius: 50%; border: 1px solid rgba(201,168,76,.25); border-left-color: var(--gold); animation: spin 18s linear infinite; }
+  .orb::after { content: ''; position: absolute; inset: 3rem; border-radius: 50%; border: 1px dashed rgba(201,168,76,.25); animation: spin 12s linear infinite reverse; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .list { padding-bottom: 8rem; display: grid; gap: 3rem; }
+  .list :global(.next) { margin-top: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+</style>

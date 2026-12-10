@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Mandala from '../../components/Mandala.astro';
+import { langs, type Lang } from '../../i18n/ui';
+import { forms } from '../../i18n/forms';
+export function getStaticPaths() { return langs.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const f = forms[lang].thanks;
+---
+<Base lang={lang} title={f.title} path="thanks/">
+  <section class="ty">
+    <div class="m"><Mandala /></div>
+    <h1>{f.title}</h1>
+    <p class="lead">{f.text}</p>
+    <div class="row">
+      <a class="btn" href={`/${lang}/`}>{f.home}</a>
+      <a class="btn ghost" href={`/${lang}/blog/`}>{f.blog}</a>
+    </div>
+  </section>
+</Base>
+<style>
+  .ty { min-height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 1rem; padding: 8rem 1.5rem 4rem; }
+  .m { width: 220px; animation: pop 1.6s var(--ease); }
+  @keyframes pop { from { opacity: 0; transform: scale(.5) rotate(-90deg); } }
+  h1 { font-size: clamp(3rem, 8vw, 5rem); font-style: italic; color: var(--gold-2); }
+  .row { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem; }
+</style>

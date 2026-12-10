@@ -1,0 +1,60 @@
+---
+// Layered, counter-rotating mandala. Each ring spins at its own speed.
+const petals = Array.from({ length: 12 }, (_, i) => i * 30);
+const ticks = Array.from({ length: 72 }, (_, i) => i * 5);
+const glyphs = ['☉', '☽', '♁', '☿', '♀', '♂', '♃', '♄'];
+---
+<div class="mandala" aria-hidden="true">
+  <svg viewBox="-300 -300 600 600">
+    <defs>
+      <radialGradient id="core" r="1">
+        <stop offset="0" stop-color="#e8cc7a" stop-opacity=".5" />
+        <stop offset="1" stop-color="#c9a84c" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <circle r="130" fill="url(#core)" class="pulse" />
+
+    <g class="ring r1">
+      <circle r="285" />
+      {ticks.map((a) => <line x1="0" y1="-285" x2="0" y2={a % 30 === 0 ? -262 : -275} transform={`rotate(${a})`} />)}
+    </g>
+    <g class="ring r2">
+      <circle r="240" stroke-dasharray="2 8" />
+      {glyphs.map((g, i) => <text transform={`rotate(${i * 45}) translate(0 -250)`} text-anchor="middle" dominant-baseline="middle">{g}</text>)}
+    </g>
+    <g class="ring r3">
+      {petals.map((a) => <ellipse rx="40" ry="110" cy="-95" transform={`rotate(${a})`} />)}
+    </g>
+    <g class="ring r4">
+      <polygon points="0,-170 147,85 -147,85" />
+      <polygon points="0,170 147,-85 -147,-85" />
+      <circle r="170" />
+    </g>
+    <g class="ring r5">
+      {petals.map((a) => <path d="M0 -60 Q 20 -20 0 0 Q -20 -20 0 -60" transform={`rotate(${a})`} />)}
+      <circle r="60" />
+    </g>
+    <g class="eye">
+      <circle r="22" />
+      <circle r="6" fill="#c9a84c" />
+    </g>
+  </svg>
+</div>
+
+<style>
+  .mandala { width: 100%; aspect-ratio: 1; will-change: transform; transition: transform .6s var(--ease); }
+  svg { width: 100%; height: 100%; overflow: visible; }
+  .ring, .eye { fill: none; stroke: var(--gold); stroke-width: 1; transform-origin: 0 0; }
+  .ring text { fill: var(--gold); stroke: none; font-size: 18px; }
+  .r1 { opacity: .45; animation: spin 120s linear infinite; }
+  .r2 { opacity: .7; animation: spin 80s linear infinite reverse; }
+  .r3 { opacity: .35; animation: spin 60s linear infinite; }
+  .r4 { opacity: .55; animation: spin 45s linear infinite reverse; }
+  .r5 { opacity: .8; animation: spin 30s linear infinite; }
+  .r3 ellipse { animation: breathe 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse { animation: pulse 6s ease-in-out infinite; transform-origin: 0 0; }
+  .eye { animation: pulse 4s ease-in-out infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes pulse { 50% { transform: scale(1.15); opacity: .7; } }
+  @keyframes breathe { 50% { transform: scaleY(.85); } }
+</style>

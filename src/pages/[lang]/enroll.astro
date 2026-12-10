@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import FormShell from '../../components/FormShell.astro';
+import { langs, ui, type Lang } from '../../i18n/ui';
+import { forms } from '../../i18n/forms';
+export function getStaticPaths() { return langs.map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const t = ui[lang]; const f = forms[lang];
+---
+<Base lang={lang} title={f.enroll.title} description={f.enroll.lead} path="enroll/">
+  <FormShell label={t.program.label} title={f.enroll.title} lead={f.enroll.lead} points={f.enroll.points}>
+    <form name="enroll" method="POST" action={`/${lang}/thanks/`} data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="enroll" />
+      <input type="hidden" name="language" value={lang} />
+      <p class="hp"><label>Leave empty <input name="bot-field" /></label></p>
+      <label>{f.name} <input name="name" required autocomplete="name" /></label>
+      <label>{f.email} <input type="email" name="email" required autocomplete="email" /></label>
+      <label>{f.enroll.why} <textarea name="intention" placeholder={f.enroll.whyHint} style="min-height:5rem"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required /> {f.consent}</label>
+      <button class="btn" type="submit">{t.program.cta}</button>
+    </form>
+  </FormShell>
+</Base>

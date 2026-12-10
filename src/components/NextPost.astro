@@ -1,0 +1,46 @@
+---
+// Teaser for the next scheduled post with a live countdown.
+import type { Post } from '../lib/posts';
+import { ui, locales } from '../i18n/ui';
+interface Props { post: Post }
+const { post } = Astro.props;
+const t = ui[post.lang];
+const date = post.data.date.toLocaleDateString(locales[post.lang], { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<div class="next" data-reveal data-at={post.data.date.toISOString()} data-soon={t.blog.soon}>
+  <span class="label">{t.blog.next}</span>
+  <h3>{post.data.title}</h3>
+  <p class="when">{date}</p>
+  <div class="cd">
+    <div><b data-u="d">00</b><span>{t.blog.days}</span></div>
+    <div><b data-u="h">00</b><span>{t.blog.hours}</span></div>
+    <div><b data-u="m">00</b><span>{t.blog.mins}</span></div>
+    <div><b data-u="s">00</b><span>{t.blog.secs}</span></div>
+  </div>
+</div>
+<style>
+  .next { margin-top: 3rem; padding: 2.5rem; border: 1px dashed rgba(201,168,76,.4); display: grid; gap: .8rem; justify-items: start; position: relative; overflow: hidden; }
+  .next::after { content: ''; position: absolute; width: 300px; height: 300px; right: -100px; top: -100px; border: 1px solid rgba(201,168,76,.2); border-radius: 50%; border-top-color: var(--gold); animation: orbit 6s linear infinite; }
+  @keyframes orbit { to { transform: rotate(360deg); } }
+  h3 { font-size: clamp(1.6rem, 3vw, 2.4rem); font-style: italic; }
+  .when { margin: 0; color: var(--muted); }
+  .cd { display: flex; gap: 1.5rem; margin-top: .5rem; }
+  .cd div { display: grid; text-align: center; }
+  .cd b { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--gold-2); font-variant-numeric: tabular-nums; }
+  .cd span { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('.next[data-at]').forEach((el) => {
+    const at = new Date(el.dataset.at!).getTime();
+    const set = (u: string, v: number) => { el.querySelector(`[data-u="${u}"]`)!.textContent = String(v).padStart(2, '0'); };
+    const tick = () => {
+      let s = Math.max(0, Math.floor((at - Date.now()) / 1000));
+      if (s === 0) { el.querySelector('.cd')!.textContent = el.dataset.soon!; return; }
+      set('d', Math.floor(s / 86400)); s %= 86400;
+      set('h', Math.floor(s / 3600)); s %= 3600;
+      set('m', Math.floor(s / 60)); set('s', s % 60);
+      setTimeout(tick, 1000);
+    };
+    tick();
+  });
+</script>

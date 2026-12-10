@@ -1,0 +1,122 @@
+---
+import '../styles/global.css';
+import { languages, langs, ui, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; title?: string; description?: string; path?: string }
+const { lang, title, description, path = '' } = Astro.props;
+const t = ui[lang];
+const pageTitle = title ? `${title} — Jungian.it` : `Jungian.it — ${t.hero.title1} ${t.hero.title2}`;
+const desc = description ?? t.hero.lead;
+const year = new Date().getFullYear();
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={desc} />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={desc} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}/${path}`, Astro.site)} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL(`/en/${path}`, Astro.site)} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <header class="nav" id="nav">
+    <div class="container nav-in">
+      <a href={`/${lang}/`} class="logo">Jungian<span>.it</span></a>
+      <nav class="links" id="links">
+        <a href={`/${lang}/#about`}>{t.nav.about}</a>
+        <a href={`/${lang}/#program`}>{t.nav.program}</a>
+        <a href={`/${lang}/#films`}>{t.nav.films}</a>
+        <a href={`/${lang}/blog/`}>{t.nav.blog}</a>
+        <a href={`/${lang}/#work`}>{t.nav.work}</a>
+      </nav>
+      <details class="lang">
+        <summary>{lang.toUpperCase()} <span aria-hidden="true">▾</span></summary>
+        <ul>
+          {langs.map((l) => (
+            <li><a href={`/${l}/${path}`} aria-current={l === lang ? 'true' : undefined} hreflang={l}>{languages[l]}</a></li>
+          ))}
+        </ul>
+      </details>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main><slot /></main>
+
+  <footer class="footer">
+    <div class="container foot-in">
+      <a href={`/${lang}/`} class="logo">Jungian<span>.it</span></a>
+      <p>© {year} · {t.footer.line}</p>
+      <p class="langs">{langs.map((l) => <a href={`/${l}/${path}`}>{l.toUpperCase()}</a>)}</p>
+    </div>
+  </footer>
+
+  <script>
+    // scroll reveal
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }, { threshold: 0.15 });
+    document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+
+    // sticky nav state
+    const nav = document.getElementById('nav')!;
+    const onScroll = () => nav.classList.toggle('solid', scrollY > 40);
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // mobile menu
+    document.getElementById('burger')!.addEventListener('click', () => nav.classList.toggle('open'));
+    document.querySelectorAll('#links a').forEach((a) => a.addEventListener('click', () => nav.classList.remove('open')));
+
+    // cursor glow
+    const glow = document.querySelector<HTMLElement>('.glow')!;
+    if (matchMedia('(pointer: fine)').matches) {
+      addEventListener('pointermove', (e) => { glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; });
+    } else glow.style.opacity = '0';
+  </script>
+</body>
+</html>
+
+<style>
+  .nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: background .4s, padding .4s; padding: 1.6rem 0; }
+  .nav.solid { background: rgba(18,13,10,.82); backdrop-filter: blur(14px); padding: .9rem 0; border-bottom: 1px solid rgba(201,168,76,.12); }
+  .nav-in { display: flex; align-items: center; gap: 2rem; }
+  .logo { font-family: var(--display); font-size: 1.35rem; letter-spacing: .12em; }
+  .logo span { color: var(--gold); }
+  .links { display: flex; gap: 2rem; margin-left: auto; }
+  .links a { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); position: relative; transition: color .3s; }
+  .links a::after { content: ''; position: absolute; left: 0; bottom: -4px; height: 1px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: right; transition: transform .4s var(--ease); }
+  .links a:hover { color: var(--cream); }
+  .links a:hover::after { transform: scaleX(1); transform-origin: left; }
+  .lang { position: relative; font-family: var(--display); font-size: .75rem; letter-spacing: .2em; }
+  .lang summary { cursor: pointer; list-style: none; padding: .45rem .8rem; border: 1px solid rgba(201,168,76,.4); color: var(--gold); }
+  .lang summary::-webkit-details-marker { display: none; }
+  .lang ul { position: absolute; right: 0; top: calc(100% + .5rem); margin: 0; padding: .5rem 0; list-style: none; background: var(--ink-2); border: 1px solid rgba(201,168,76,.25); min-width: 10rem; animation: drop .3s var(--ease); }
+  .lang li a { display: block; padding: .5rem 1rem; font-family: var(--sans); letter-spacing: .05em; font-size: .9rem; color: var(--muted); }
+  .lang li a:hover, .lang li a[aria-current] { color: var(--gold-2); background: rgba(201,168,76,.06); }
+  @keyframes drop { from { opacity: 0; transform: translateY(-6px); } }
+  .burger { display: none; background: none; border: 0; width: 32px; height: 24px; position: relative; cursor: pointer; }
+  .burger span { position: absolute; left: 0; right: 0; height: 1px; background: var(--gold); transition: transform .4s var(--ease); }
+  .burger span:first-child { top: 7px; } .burger span:last-child { bottom: 7px; }
+  .nav.open .burger span:first-child { transform: translateY(4px) rotate(45deg); }
+  .nav.open .burger span:last-child { transform: translateY(-4px) rotate(-45deg); }
+  @media (max-width: 900px) {
+    .burger { display: block; }
+    .lang { margin-left: auto; }
+    .links { position: fixed; inset: 0; flex-direction: column; justify-content: center; align-items: center; gap: 2.2rem; background: rgba(18,13,10,.97); clip-path: circle(0 at calc(100% - 3rem) 2.5rem); transition: clip-path .7s var(--ease); z-index: -1; margin: 0; }
+    .links a { font-size: 1rem; }
+    .nav.open .links { clip-path: circle(150% at calc(100% - 3rem) 2.5rem); }
+  }
+  .footer { border-top: 1px solid rgba(201,168,76,.15); padding: 3rem 0; color: var(--muted); font-size: .85rem; }
+  .foot-in { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between; }
+  .foot-in p { margin: 0; }
+  .langs { display: flex; gap: 1rem; letter-spacing: .15em; }
+  .langs a:hover { color: var(--gold); }
+</style>
