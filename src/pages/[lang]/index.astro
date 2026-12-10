@@ -2,6 +2,7 @@
 import { u, abs, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../../lib/url';
 import InstagramIcon from '../../components/InstagramIcon.astro';
 import { social } from '../../i18n/social';
+import { seo } from '../../i18n/seo';
 import Base from '../../layouts/Base.astro';
 import Mandala from '../../components/Mandala.astro';
 import PostCard from '../../components/PostCard.astro';
@@ -18,6 +19,7 @@ const latest = (await published(lang)).slice(0, 3);
 const next = (await upcoming(lang))[0];
 const roman = ['I', 'II', 'III', 'IV', 'V'];
 const so = social[lang];
+const sx = seo[lang];
 const jsonld = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -27,7 +29,7 @@ const jsonld = {
 };
 const split = (s: string) => s.split(' ');
 ---
-<Base lang={lang}>
+<Base lang={lang} fullTitle={sx.homeTitle} description={sx.homeDesc}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   <!-- HERO -->
   <section class="hero">
@@ -82,6 +84,15 @@ const split = (s: string) => s.split(' ');
         ))}
       </div>
       <div class="dots">{t.quotes.map((_, i) => <button class:list={{ on: i === 0 }} aria-label={`Quote ${i + 1}`} data-i={i}></button>)}</div>
+    </div>
+  </section>
+
+  <!-- TOPICS (search-intent hub) -->
+  <section class="topics">
+    <div class="container" data-reveal>
+      <span class="label">{sx.topicsLabel}</span>
+      <h2>{sx.topicsTitle}</h2>
+      <ul class="chips">{sx.topics.map((tp, i) => <li style={`--i:${i}`}><a href={u(`/${lang}/blog/`)}>{tp}</a></li>)}</ul>
     </div>
   </section>
 
@@ -303,6 +314,13 @@ const split = (s: string) => s.split(' ');
   .dots { display: flex; justify-content: center; gap: .8rem; margin-top: 2rem; }
   .dots button { width: 28px; height: 2px; border: 0; background: rgba(201,168,76,.3); cursor: pointer; padding: 0; transition: all .4s; }
   .dots button.on { background: var(--gold); width: 56px; }
+
+  /* TOPICS */
+  .topics { padding: 2rem 0 4rem; }
+  .chips { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: .8rem; }
+  .chips a { display: inline-block; padding: .7rem 1.3rem; border: 1px solid rgba(201,168,76,.3); border-radius: 999px; font-family: var(--serif); font-size: 1.2rem; font-style: italic; transition: all .4s var(--ease); animation: float 6s ease-in-out infinite; animation-delay: calc(var(--i) * -.7s); }
+  .chips a:hover { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  @keyframes float { 50% { transform: translateY(-6px); } }
 
   /* TIMELINE */
   .timeline { list-style: none; padding: 0; margin: 4rem 0 0; position: relative; display: grid; gap: 1.2rem; }

@@ -5,13 +5,13 @@ import { social } from '../i18n/social';
 import '../styles/global.css';
 import { languages, langs, ui, locales, type Lang } from '../i18n/ui';
 
-interface Props { lang: Lang; title?: string; description?: string; path?: string; type?: 'website' | 'article'; noindex?: boolean }
-const { lang, title, description, path = '', type = 'website', noindex = false } = Astro.props;
+interface Props { lang: Lang; title?: string; fullTitle?: string; description?: string; path?: string; type?: 'website' | 'article'; noindex?: boolean }
+const { lang, title, fullTitle, description, path = '', type = 'website', noindex = false } = Astro.props;
 const canonical = abs(`/${lang}/${path}`);
 const ogLocale = locales[lang].replace('-', '_');
 const s = social[lang];
 const t = ui[lang];
-const pageTitle = title ? `${title} — Jungian.it` : `Jungian.it — ${t.hero.title1} ${t.hero.title2}`;
+const pageTitle = fullTitle ? fullTitle : title ? `${title} — Jungian.it` : `Jungian.it — ${t.hero.title1} ${t.hero.title2}`;
 const desc = description ?? t.hero.lead;
 const year = new Date().getFullYear();
 ---

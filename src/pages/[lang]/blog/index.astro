@@ -5,6 +5,7 @@ import PostCard from '../../../components/PostCard.astro';
 import NextPost from '../../../components/NextPost.astro';
 import { langs, ui, type Lang } from '../../../i18n/ui';
 import { published, upcoming } from '../../../lib/posts';
+import { seo } from '../../../i18n/seo';
 
 export function getStaticPaths() {
   return langs.map((lang) => ({ params: { lang } }));
@@ -14,7 +15,7 @@ const t = ui[lang];
 const posts = await published(lang);
 const next = (await upcoming(lang))[0];
 ---
-<Base lang={lang} title={t.nav.blog} path="blog/">
+<Base lang={lang} fullTitle={`${seo[lang].blogTitle} | Jungian.it`} description={seo[lang].blogDesc} path="blog/">
   <section class="section head">
     <div class="container">
       <span class="label fade">{t.blog.label}</span>
