@@ -1,6 +1,9 @@
 import { defineConfig } from 'astro/config';
 
+// On GitHub Pages the workflow passes the real URL and base path.
+// Once jungian.it is connected, base becomes "/" automatically.
 export default defineConfig({
-  site: 'https://jungian.it',
+  site: process.env.SITE_URL || 'https://jungian.it',
+  base: process.env.BASE_PATH || '/',
   trailingSlash: 'always',
 });

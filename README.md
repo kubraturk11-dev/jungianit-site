@@ -1,6 +1,6 @@
 # Jungian.it — site
 
-Astro ile kurulmuş, 6 dilli (TR · EN · DE · FR · PT · ES), animasyonlu statik site. Netlify'da yayınlanır.
+Astro ile kurulmuş, 6 dilli (TR · EN · DE · FR · PT · ES), animasyonlu statik site. GitHub Pages'te yayınlanır.
 
 ## Çalıştırma
     npm install
@@ -19,16 +19,23 @@ Astro ile kurulmuş, 6 dilli (TR · EN · DE · FR · PT · ES), animasyonlu sta
    Zamanlanmış yazının sadece başlığı ve geri sayımı "Sıradaki yazı" kutusunda görünür.
 4. Bir dilde dosya yoksa o yazı o dilde görünmez.
 
-## Netlify kurulumu (bir kez)
-1. Bu klasörü bir GitHub reposuna koy, Netlify'da "Import from Git" ile bağla
-   (build ayarları `netlify.toml`'dan otomatik gelir).
-2. Netlify → Site configuration → Build & deploy → **Build hooks** → yeni hook oluştur.
-3. Hook URL'sini Site configuration → **Environment variables** içine `BUILD_HOOK_URL` olarak ekle.
-4. `netlify/functions/scheduled-publish.mjs` her gün 06:00 UTC'de (Türkiye 09:00) siteyi yeniden
-   derler; tarihi gelen yazılar o anda yayına girer. Saati değiştirmek için dosyadaki `schedule`'ı düzenle.
-5. **Formlar:** Netlify → Site configuration → Forms → *Enable form detection*. Sonra
-   Forms → Form notifications → *Email notification* ile gelen başvuruları e-postana yönlendir.
-   Seans talepleri `session`, program kayıtları `enroll` formunda toplanır.
-6. Domain: Netlify → Domain management → `jungian.it` ekle ve DNS'i Netlify'a yönlendir.
+## Yayın: GitHub Pages
+- Her `main` push'unda ve **her gün 06:00 UTC'de (Türkiye 09:00)** `.github/workflows/deploy.yml` siteyi derleyip yayınlar.
+  Tarihi gelen yazılar o anda yayına girer. Saati değiştirmek için dosyadaki `cron` satırını düzenle.
+- Elle tetiklemek için: GitHub → Actions → *Deploy site* → *Run workflow*.
+- Not: GitHub, açık depolarda 60 gün hiç commit olmazsa zamanlanmış işi durdurur. Düzenli yazı ekledikçe sorun olmaz;
+  durursa Actions sekmesinden tekrar *Enable* demek yeterli.
+
+## Formlar
+- Seans ve program formları FormSubmit üzerinden `info@jungian.it` adresine e-posta olarak gelir (`src/lib/url.ts`).
+- İlk başvuruda FormSubmit bu adrese bir **onay maili** gönderir; içindeki linke tıklamadan başvurular gelmez.
+- Ücretsizdir, hesap gerekmez.
+
+## jungian.it alan adını bağlama
+1. GitHub → depo → Settings → Pages → *Custom domain*: `jungian.it` yaz, kaydet.
+2. Alan adını aldığın firmanın DNS panelinde:
+   - `A` kayıtları (@): 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - `CNAME` (www): `kubraturk11-dev.github.io`
+3. DNS yayılınca *Enforce HTTPS*'i işaretle. Site adresi otomatik olarak jungian.it olur.
 
 `/` adresine gelen ziyaretçi tarayıcı diline göre `/tr/`, `/de/` vb. sayfaya yönlendirilir.

@@ -1,4 +1,5 @@
 ---
+import { u, abs } from '../lib/url';
 import '../styles/global.css';
 import { languages, langs, ui, type Lang } from '../i18n/ui';
 
@@ -18,9 +19,9 @@ const year = new Date().getFullYear();
   <meta name="description" content={desc} />
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={desc} />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(`/${l}/${path}`, Astro.site)} />)}
-  <link rel="alternate" hreflang="x-default" href={new URL(`/en/${path}`, Astro.site)} />
+  <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
+  {langs.map((l) => <link rel="alternate" hreflang={l} href={abs(`/${l}/${path}`)} />)}
+  <link rel="alternate" hreflang="x-default" href={abs(`/en/${path}`)} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -29,19 +30,19 @@ const year = new Date().getFullYear();
   <div class="glow" aria-hidden="true"></div>
   <header class="nav" id="nav">
     <div class="container nav-in">
-      <a href={`/${lang}/`} class="logo">Jungian<span>.it</span></a>
+      <a href={u(`/${lang}/`)} class="logo">Jungian<span>.it</span></a>
       <nav class="links" id="links">
-        <a href={`/${lang}/#about`}>{t.nav.about}</a>
-        <a href={`/${lang}/#program`}>{t.nav.program}</a>
-        <a href={`/${lang}/#films`}>{t.nav.films}</a>
-        <a href={`/${lang}/blog/`}>{t.nav.blog}</a>
-        <a href={`/${lang}/#work`}>{t.nav.work}</a>
+        <a href={u(`/${lang}/#about`)}>{t.nav.about}</a>
+        <a href={u(`/${lang}/#program`)}>{t.nav.program}</a>
+        <a href={u(`/${lang}/#films`)}>{t.nav.films}</a>
+        <a href={u(`/${lang}/blog/`)}>{t.nav.blog}</a>
+        <a href={u(`/${lang}/#work`)}>{t.nav.work}</a>
       </nav>
       <details class="lang">
         <summary>{lang.toUpperCase()} <span aria-hidden="true">▾</span></summary>
         <ul>
           {langs.map((l) => (
-            <li><a href={`/${l}/${path}`} aria-current={l === lang ? 'true' : undefined} hreflang={l}>{languages[l]}</a></li>
+            <li><a href={u(`/${l}/${path}`)} aria-current={l === lang ? 'true' : undefined} hreflang={l}>{languages[l]}</a></li>
           ))}
         </ul>
       </details>
@@ -53,9 +54,9 @@ const year = new Date().getFullYear();
 
   <footer class="footer">
     <div class="container foot-in">
-      <a href={`/${lang}/`} class="logo">Jungian<span>.it</span></a>
+      <a href={u(`/${lang}/`)} class="logo">Jungian<span>.it</span></a>
       <p>© {year} · {t.footer.line}</p>
-      <p class="langs">{langs.map((l) => <a href={`/${l}/${path}`}>{l.toUpperCase()}</a>)}</p>
+      <p class="langs">{langs.map((l) => <a href={u(`/${l}/${path}`)}>{l.toUpperCase()}</a>)}</p>
     </div>
   </footer>
 

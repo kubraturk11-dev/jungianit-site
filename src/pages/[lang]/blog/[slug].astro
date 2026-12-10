@@ -1,4 +1,5 @@
 ---
+import { u } from '../../../lib/url';
 import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { langs, ui, locales } from '../../../i18n/ui';
@@ -19,7 +20,7 @@ const date = post.data.date.toLocaleDateString(locales[post.lang], { day: 'numer
 <Base lang={post.lang} title={post.data.title} description={post.data.description} path={`blog/${post.slug}/`}>
   <div class="progress" id="progress"></div>
   <article class="container post">
-    <a class="back" href={`/${post.lang}/blog/`}>← {t.blog.back}</a>
+    <a class="back" href={u(`/${post.lang}/blog/`)}>← {t.blog.back}</a>
     <p class="label">{date}</p>
     <h1>{post.data.title}</h1>
     <p class="desc">{post.data.description}</p>

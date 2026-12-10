@@ -1,4 +1,5 @@
 ---
+import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import Mandala from '../../components/Mandala.astro';
 import PostCard from '../../components/PostCard.astro';
@@ -30,7 +31,7 @@ const split = (s: string) => s.split(' ');
         <p class="lead fade" style="--d:1.1s">{t.hero.lead}</p>
         <div class="ctas fade" style="--d:1.3s">
           <a class="btn" href="#program">{t.hero.cta}</a>
-          <a class="btn ghost" href={`/${lang}/blog/`}>{t.hero.cta2}</a>
+          <a class="btn ghost" href={u(`/${lang}/blog/`)}>{t.hero.cta2}</a>
         </div>
       </div>
       <div class="hero-art" id="art"><Mandala /></div>
@@ -92,7 +93,7 @@ const split = (s: string) => s.split(' ');
       </ol>
       <div class="prog-cta" data-reveal>
         <span>{t.program.free}</span>
-        <a class="btn" href={`/${lang}/enroll/`}>{t.program.cta}</a>
+        <a class="btn" href={u(`/${lang}/enroll/`)}>{t.program.cta}</a>
       </div>
     </div>
   </section>
@@ -127,7 +128,7 @@ const split = (s: string) => s.split(' ');
     <div class="container">
       <div class="blog-head" data-reveal>
         <div><span class="label">{t.blog.label}</span><h2>{t.blog.title}</h2></div>
-        <a class="btn ghost" href={`/${lang}/blog/`}>{t.blog.all}</a>
+        <a class="btn ghost" href={u(`/${lang}/blog/`)}>{t.blog.all}</a>
       </div>
       {latest.length ? (
         <div class="grid">{latest.map((p, i) => <PostCard post={p} i={i} />)}</div>
@@ -143,7 +144,7 @@ const split = (s: string) => s.split(' ');
         <span class="label">{t.work.label}</span>
         <h2>{t.work.title}</h2>
         <p class="lead">{t.work.text}</p>
-        <a class="btn" href={`/${lang}/book/`}>{t.work.cta}</a>
+        <a class="btn" href={u(`/${lang}/book/`)}>{t.work.cta}</a>
       </div>
       <ul class="steps">
         {t.work.steps.map((s, i) => (
