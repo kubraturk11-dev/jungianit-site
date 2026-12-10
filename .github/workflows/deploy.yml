@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Every day 06:00 UTC (09:00 Türkiye): posts whose date has arrived go live.
-    - cron: '0 6 * * *'
+    # Twice a day, 06:00 and 18:00 UTC (09:00 and 21:00 Türkiye):
+    # posts whose date has arrived go live.
+    - cron: '0 6,18 * * *'
   workflow_dispatch:
 
 permissions:

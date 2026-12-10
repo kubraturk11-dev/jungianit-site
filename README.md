@@ -10,9 +10,15 @@ Astro ile kurulmuş, 6 dilli (TR · EN · DE · FR · PT · ES), animasyonlu sta
 ## Metinleri değiştirme
 - Tüm sayfa metinleri (6 dil): `src/i18n/ui.ts`
 - Form metinleri: `src/i18n/forms.ts`
+- Instagram hesabı ve form e-postası: `src/lib/url.ts`
+
+## SEO
+`/sitemap.xml` (tüm diller, hreflang), `/robots.txt`, her dil için `/<dil>/rss.xml`, canonical ve Open Graph etiketleri,
+ana sayfada Organization/WebSite, yazılarda BlogPosting yapısal verisi (JSON-LD) otomatik üretilir.
+Google Search Console'a `https://jungian.it.com/sitemap.xml` adresini bir kez eklemen yeterli.
 
 ## Blog yazısı ekleme ve zamanlama
-1. `npm run new-post -- yazi-adi 2027-01-15`
+1. `npm run new-post -- yazi-adi 2027-01-15 am` (sabah 09:00) veya `... pm` (akşam 21:00)
    → `src/content/blog/yazi-adi/` içinde her dil için bir `.md` dosyası açar.
 2. Başlık, açıklama ve metni yaz, `draft: false` yap.
 3. `date` geçmişte/bugünse yazı hemen yayınlanır; **gelecekteyse zamanlanmış olur**.
@@ -20,14 +26,14 @@ Astro ile kurulmuş, 6 dilli (TR · EN · DE · FR · PT · ES), animasyonlu sta
 4. Bir dilde dosya yoksa o yazı o dilde görünmez.
 
 ## Yayın: GitHub Pages
-- Her `main` push'unda ve **her gün 06:00 UTC'de (Türkiye 09:00)** `.github/workflows/deploy.yml` siteyi derleyip yayınlar.
+- Her `main` push'unda ve **her gün iki kez: 06:00 ve 18:00 UTC'de (Türkiye 09:00 ve 21:00)** `.github/workflows/deploy.yml` siteyi derleyip yayınlar.
   Tarihi gelen yazılar o anda yayına girer. Saati değiştirmek için dosyadaki `cron` satırını düzenle.
 - Elle tetiklemek için: GitHub → Actions → *Deploy site* → *Run workflow*.
 - Not: GitHub, açık depolarda 60 gün hiç commit olmazsa zamanlanmış işi durdurur. Düzenli yazı ekledikçe sorun olmaz;
   durursa Actions sekmesinden tekrar *Enable* demek yeterli.
 
 ## Formlar
-- Seans ve program formları FormSubmit üzerinden `info@jungian.it` adresine e-posta olarak gelir (`src/lib/url.ts`).
+- Seans ve program formları FormSubmit üzerinden `src/lib/url.ts` içindeki adrese e-posta olarak gelir (`src/lib/url.ts`).
 - İlk başvuruda FormSubmit bu adrese bir **onay maili** gönderir; içindeki linke tıklamadan başvurular gelmez.
 - Ücretsizdir, hesap gerekmez.
 

@@ -1,10 +1,15 @@
 ---
-import { u, abs } from '../lib/url';
+import { u, abs, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../lib/url';
+import InstagramIcon from '../components/InstagramIcon.astro';
+import { social } from '../i18n/social';
 import '../styles/global.css';
-import { languages, langs, ui, type Lang } from '../i18n/ui';
+import { languages, langs, ui, locales, type Lang } from '../i18n/ui';
 
-interface Props { lang: Lang; title?: string; description?: string; path?: string }
-const { lang, title, description, path = '' } = Astro.props;
+interface Props { lang: Lang; title?: string; description?: string; path?: string; type?: 'website' | 'article'; noindex?: boolean }
+const { lang, title, description, path = '', type = 'website', noindex = false } = Astro.props;
+const canonical = abs(`/${lang}/${path}`);
+const ogLocale = locales[lang].replace('-', '_');
+const s = social[lang];
 const t = ui[lang];
 const pageTitle = title ? `${title} — Jungian.it` : `Jungian.it — ${t.hero.title1} ${t.hero.title2}`;
 const desc = description ?? t.hero.lead;
@@ -17,8 +22,20 @@ const year = new Date().getFullYear();
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{pageTitle}</title>
   <meta name="description" content={desc} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta property="og:site_name" content="Jungian.it" />
+  <meta property="og:type" content={type} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content={ogLocale} />
   <meta property="og:title" content={pageTitle} />
   <meta property="og:description" content={desc} />
+  <meta property="og:image" content={abs('/og.png')} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#120d0a" />
+  <link rel="alternate" type="application/rss+xml" title={`Jungian.it (${lang.toUpperCase()})`} href={abs(`/${lang}/rss.xml`)} />
+  <link rel="sitemap" href={abs('/sitemap.xml')} />
+  <slot name="head" />
   <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
   {langs.map((l) => <link rel="alternate" hreflang={l} href={abs(`/${l}/${path}`)} />)}
   <link rel="alternate" hreflang="x-default" href={abs(`/en/${path}`)} />
@@ -38,6 +55,7 @@ const year = new Date().getFullYear();
         <a href={u(`/${lang}/blog/`)}>{t.nav.blog}</a>
         <a href={u(`/${lang}/#work`)}>{t.nav.work}</a>
       </nav>
+      <a class="nav-ig" href={INSTAGRAM_URL} target="_blank" rel="me noopener" aria-label="Instagram"><InstagramIcon /></a>
       <details class="lang">
         <summary>{lang.toUpperCase()} <span aria-hidden="true">▾</span></summary>
         <ul>
@@ -56,6 +74,8 @@ const year = new Date().getFullYear();
     <div class="container foot-in">
       <a href={u(`/${lang}/`)} class="logo">Jungian<span>.it</span></a>
       <p>© {year} · {t.footer.line}</p>
+      <a class="ig" href={INSTAGRAM_URL} target="_blank" rel="me noopener"><InstagramIcon /> @{INSTAGRAM_HANDLE}</a>
+      <a class="rss" href={u(`/${lang}/rss.xml`)}>{s.rss}</a>
       <p class="langs">{langs.map((l) => <a href={u(`/${l}/${path}`)}>{l.toUpperCase()}</a>)}</p>
     </div>
   </footer>
@@ -118,6 +138,11 @@ const year = new Date().getFullYear();
   .footer { border-top: 1px solid rgba(201,168,76,.15); padding: 3rem 0; color: var(--muted); font-size: .85rem; }
   .foot-in { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between; }
   .foot-in p { margin: 0; }
+  .ig, .rss { display: inline-flex; align-items: center; gap: .5rem; color: var(--gold); letter-spacing: .05em; }
+  .ig:hover, .rss:hover { color: var(--gold-2); }
+  .nav-ig { color: var(--gold); display: grid; place-items: center; transition: transform .4s var(--ease), color .3s; }
+  .nav-ig:hover { color: var(--gold-2); transform: rotate(-12deg) scale(1.1); }
+  @media (max-width: 900px) { .nav-ig { margin-left: auto; } .lang { margin-left: 0 !important; } }
   .langs { display: flex; gap: 1rem; letter-spacing: .15em; }
   .langs a:hover { color: var(--gold); }
 </style>

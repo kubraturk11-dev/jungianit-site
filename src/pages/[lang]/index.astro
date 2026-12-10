@@ -1,5 +1,7 @@
 ---
-import { u } from '../../lib/url';
+import { u, abs, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../../lib/url';
+import InstagramIcon from '../../components/InstagramIcon.astro';
+import { social } from '../../i18n/social';
 import Base from '../../layouts/Base.astro';
 import Mandala from '../../components/Mandala.astro';
 import PostCard from '../../components/PostCard.astro';
@@ -15,9 +17,18 @@ const t = ui[lang];
 const latest = (await published(lang)).slice(0, 3);
 const next = (await upcoming(lang))[0];
 const roman = ['I', 'II', 'III', 'IV', 'V'];
+const so = social[lang];
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'Organization', '@id': abs('/#org'), name: 'Jungian.it', url: abs('/'), logo: abs('/favicon.svg'), sameAs: [INSTAGRAM_URL] },
+    { '@type': 'WebSite', '@id': abs('/#site'), name: 'Jungian.it', url: abs(`/${lang}/`), inLanguage: lang, publisher: { '@id': abs('/#org') } },
+  ],
+};
 const split = (s: string) => s.split(' ');
 ---
 <Base lang={lang}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   <!-- HERO -->
   <section class="hero">
     <canvas id="stars" aria-hidden="true"></canvas>
@@ -134,6 +145,19 @@ const split = (s: string) => s.split(' ');
         <div class="grid">{latest.map((p, i) => <PostCard post={p} i={i} />)}</div>
       ) : <p class="lead">{t.blog.empty}</p>}
       {next && <NextPost post={next} />}
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="section insta" id="instagram">
+    <div class="container insta-in" data-reveal>
+      <a class="insta-orb" href={INSTAGRAM_URL} target="_blank" rel="me noopener" aria-label="Instagram"><InstagramIcon size={56} /></a>
+      <div>
+        <span class="label">{so.label}</span>
+        <h2>{so.title}</h2>
+        <p class="lead">{so.text}</p>
+        <a class="btn" href={INSTAGRAM_URL} target="_blank" rel="me noopener">{so.cta}</a>
+      </div>
     </div>
   </section>
 
@@ -309,6 +333,17 @@ const split = (s: string) => s.split(' ');
   /* BLOG */
   .blog-head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: 3rem; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+
+  /* INSTAGRAM */
+  .insta-in { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center; }
+  .insta-orb { width: 11rem; height: 11rem; border-radius: 50%; display: grid; place-items: center; color: var(--gold-2); position: relative;
+    background: radial-gradient(circle, rgba(201,168,76,.18), transparent 70%); }
+  .insta-orb::before, .insta-orb::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(201,168,76,.35); border-top-color: var(--gold); animation: igspin 8s linear infinite; }
+  .insta-orb::after { inset: -1.2rem; border-style: dashed; border-top-color: transparent; animation-duration: 14s; animation-direction: reverse; }
+  .insta-orb:hover { color: var(--cream); }
+  @keyframes igspin { to { transform: rotate(360deg); } }
+  .insta .btn { margin-top: 1rem; }
+  @media (max-width: 700px) { .insta-in { grid-template-columns: 1fr; gap: 2rem; justify-items: start; } }
 
   /* WORK */
   .work { background: var(--ink-2); }

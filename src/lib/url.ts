@@ -6,5 +6,8 @@ export const u = (path: string) => base + path;
 export const abs = (path: string) => new URL(u(path), import.meta.env.SITE).toString();
 
 // Form submissions are emailed by FormSubmit (formsubmit.co).
-export const FORM_EMAIL = 'info@jungian.it';
+export const FORM_EMAIL = 'kubraturk11@gmail.com';
 export const FORM_ACTION = `https://formsubmit.co/${FORM_EMAIL}`;
+
+export const INSTAGRAM_HANDLE = 'theradicaloptimism';
+export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`;
