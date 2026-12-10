@@ -9,21 +9,36 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 |---|---|---|---|---|---|
 | 2026-12-11 | am | Introduction to *Aion* (CW 9ii): why Jung wrote it, the Age of Pisces, what the book maps | jung aion summary | todo | |
 | 2026-12-11 | pm | *Aion* chapter 1 — The Ego: ego as centre of consciousness, its somatic and psychic bases | jung ego aion chapter 1 | todo | |
-| 2026-12-12 | am | Ego vs. Self: why the ego is not the whole personality (deepening chapter 1) | ego and self jung | todo | |
-| 2026-12-12 | pm | *Aion* chapter 2 — The Shadow: the moral problem, the first archetype we meet | jung shadow aion chapter 2 | todo | |
-| 2026-12-13 | am | Shadow and projection: how we see our shadow in others (from chapter 2) | shadow projection jung | todo | |
-| 2026-12-13 | pm | *Aion* chapter 3 — The Syzygy: Anima and Animus as a pair | anima animus aion chapter 3 | todo | |
-| 2026-12-14 | am | The Anima: the soul-image, moods, fascination and the mother complex | anima jung meaning | todo | |
-| 2026-12-14 | pm | The Animus: inner logos, opinions and the father complex | animus jung meaning | todo | |
-| 2026-12-15 | am | The Dark Night of the Soul — a Jungian reading (John of the Cross, nigredo, ego death) | dark night of the soul jung | todo | |
-| 2026-12-15 | pm | Dark night of the soul vs. depression: how to tell them apart (and when to seek help) | dark night of the soul vs depression | todo | |
-| 2026-12-16 | am | Walking through the dark night: practices — journaling, dreams, active imagination | how to get through dark night of the soul | todo | |
-| 2026-12-16 | pm | *Aion* chapters 1–3 together: a map from ego to wholeness | aion chapters 1-3 explained | todo | |
+| 2026-12-12 | am | Shadow work: what it is and how to do it, step by step (Jung’s view) | shadow work / gölge çalışması nasıl yapılır | todo | |
+| 2026-12-12 | pm | *Aion* ch.2 — Carl Jung on the shadow, explained simply | carl jung shadow | todo | |
+| 2026-12-13 | am | Shadow work prompts: 30 journal questions (with how to use them safely) | shadow work prompts / gölge çalışması soruları | todo | |
+| 2026-12-13 | pm | Dark night of the soul: meaning, stages and symptoms (St John of the Cross + Jung) | dark night of the soul meaning | todo | |
+| 2026-12-14 | am | How long does the dark night of the soul last? Signs it is ending | dark night of the soul how long / ne kadar sürer | todo | |
+| 2026-12-14 | pm | Dark night of the soul vs depression: how to tell the difference (and when to get help) | dark night of the soul vs depression | todo | |
+| 2026-12-15 | am | Jung’s 12 archetypes: complete list with meanings and examples | jung archetypes list | todo | |
+| 2026-12-15 | pm | Synchronicity: Carl Jung’s meaning and its spiritual meaning | synchronicity meaning / spiritual meaning | todo | |
+| 2026-12-16 | am | Carl Jung books in reading order: where beginners should start | carl jung books reading order | todo | |
+| 2026-12-16 | pm | Who was Carl Jung? His life and key ideas in 10 minutes | who was carl jung / carl jung kimdir | todo | |
 | 2026-12-17 | am | (already written) The Persona: wearing the mask without becoming it | jung persona | done | the-persona-and-the-mask |
-| 2026-12-17 | pm | The Self in *Aion*: symbols of wholeness — a preview of chapter 4 | jung self symbol aion | todo | |
+| 2026-12-17 | pm | The collective unconscious explained simply, with examples | collective unconscious explained | todo | |
+| 2026-12-18 | am | *Aion* ch.3 — Anima and animus: meaning and integration | anima animus jung | todo | |
+| 2026-12-18 | pm | Individuation: Jung’s process of becoming whole, stage by stage | individuation process jung | todo | |
+| 2026-12-19 | am | Carl Jung quotes about the shadow — what they really mean | carl jung quotes shadow | todo | |
+| 2026-12-19 | pm | Synchronicity between two people and repeating numbers (11:11): a Jungian view | synchronicity between two people | todo | |
+| 2026-12-20 | am | The Red Book (Liber Novus): what Jung’s secret book is about | carl jung red book | todo | |
+| 2026-12-20 | pm | *Man and His Symbols* summary: Jung’s most accessible book | man and his symbols summary | todo | |
+| 2026-12-21 | am | Jungian psychology: the core concepts in one guide | jungian psychology | todo | |
+| 2026-12-21 | pm | Carl Jung and spirituality: God-image, religion and the Self | carl jung spirituality | todo | |
+| 2026-12-22 | am | Feminine archetypes in Jungian psychology | feminine archetypes jung | todo | |
+| 2026-12-22 | pm | Jungian dream interpretation: how to understand your dreams | jungian dream interpretation | todo | |
+| 2026-12-23 | am | *Aion* ch.1 deeper — ego vs. Self | ego and self jung | todo | |
+| 2026-12-23 | pm | Jungian therapy: what it is and what to expect | jungian therapy | todo | |
+| 2026-12-24 | am | Spiritual awakening or dark night of the soul? A Jungian map | spiritual awakening dark night of the soul | todo | |
+| 2026-12-24 | pm | *Aion* chapters 1–4: summary and why it matters today | jung aion summary | todo | |
 
 ## Theme rules for new rows
 - Rotate: a classic Jung text (*Aion*, *Man and His Symbols*, *Memories, Dreams, Reflections*, *The Red Book*, *Psychology and Alchemy*),
   a practical shadow-work / dream-work piece, a Jungian film or myth reading, and a reader question (FAQ-style).
 - Never repeat a topic or focus keyword already in this table or in `src/content/blog/`.
+- Choose topics from the priority pillars in `docs/keywords.md` (what people actually search for), and mix in spirituality angles.
 - Keep the voice of the site: warm, precise, depth-psychological, never clinical advice.
