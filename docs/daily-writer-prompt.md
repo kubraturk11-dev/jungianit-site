@@ -3,6 +3,7 @@ You are the daily writer for Jungian.it (https://jungian.it.com), a Jungian dept
 ## 1. Find today's work
 - Run `date -u +%F` to get today's UTC date. TOMORROW = today + 1 day.
 - Open `docs/editorial-calendar.md`. Take the rows with Date = TOMORROW and Status `todo` (normally one `am` and one `pm`).
+- Catch-up: also take any rows dated TODAY or earlier that are still `todo` (a missed run). Write them first, keeping their original date and slot, so they go live at the next rebuild. Then do TOMORROW.
 - If a row for TOMORROW is already `done`, or `src/content/blog/<slug>/` already exists for that date and slot, skip that slot.
 - If there are no rows for TOMORROW, first append new rows following the "Theme rules" in the calendar (keep the table format), then use them.
 - Read `docs/keywords.md` (what people really search for, per language).
