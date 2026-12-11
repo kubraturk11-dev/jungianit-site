@@ -7,10 +7,10 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 
 | Date (UTC) | Slot | Topic (brief) | Focus keyword (en) | Status | Slug |
 |---|---|---|---|---|---|
-| 2026-12-11 | am | Introduction to *Aion* (CW 9ii): why Jung wrote it, the Age of Pisces, what the book maps | jung aion summary | todo | |
-| 2026-12-11 | pm | *Aion* chapter 1 — The Ego: ego as centre of consciousness, its somatic and psychic bases | jung ego aion chapter 1 | todo | |
-| 2026-12-12 | am | Shadow work: what it is and how to do it, step by step (Jung’s view) | shadow work / gölge çalışması nasıl yapılır | todo | |
-| 2026-12-12 | pm | *Aion* ch.2 — Carl Jung on the shadow, explained simply | carl jung shadow | todo | |
+| 2026-12-11 | am | Introduction to *Aion* (CW 9ii): why Jung wrote it, the Age of Pisces, what the book maps | jung aion summary | done | jung-aion-introduction-summary |
+| 2026-12-11 | pm | *Aion* chapter 1 — The Ego: ego as centre of consciousness, its somatic and psychic bases | jung ego aion chapter 1 | done | jung-aion-chapter-1-ego |
+| 2026-12-12 | am | Shadow work: what it is and how to do it, step by step (Jung’s view) | shadow work / gölge çalışması nasıl yapılır | done | shadow-work-how-to-guide |
+| 2026-12-12 | pm | *Aion* ch.2 — Carl Jung on the shadow, explained simply | carl jung shadow | done | carl-jung-shadow-aion-chapter-2 |
 | 2026-12-13 | am | Shadow work prompts: 30 journal questions (with how to use them safely) | shadow work prompts / gölge çalışması soruları | todo | |
 | 2026-12-13 | pm | Dark night of the soul: meaning, stages and symptoms (St John of the Cross + Jung) | dark night of the soul meaning | todo | |
 | 2026-12-14 | am | How long does the dark night of the soul last? Signs it is ending | dark night of the soul how long / ne kadar sürer | todo | |
