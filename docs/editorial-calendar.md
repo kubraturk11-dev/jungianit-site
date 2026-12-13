@@ -13,8 +13,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-12 | pm | *Aion* ch.2 — Carl Jung on the shadow, explained simply | carl jung shadow | done | carl-jung-shadow-aion-chapter-2 |
 | 2026-12-13 | am | Shadow work prompts: 30 journal questions (with how to use them safely) | shadow work prompts / gölge çalışması soruları | done | shadow-work-prompts-journal-questions |
 | 2026-12-13 | pm | Dark night of the soul: meaning, stages and symptoms (St John of the Cross + Jung) | dark night of the soul meaning | done | dark-night-of-the-soul-meaning |
-| 2026-12-14 | am | How long does the dark night of the soul last? Signs it is ending | dark night of the soul how long / ne kadar sürer | todo | |
-| 2026-12-14 | pm | Dark night of the soul vs depression: how to tell the difference (and when to get help) | dark night of the soul vs depression | todo | |
+| 2026-12-14 | am | How long does the dark night of the soul last? Signs it is ending | dark night of the soul how long / ne kadar sürer | done | dark-night-of-the-soul-how-long |
+| 2026-12-14 | pm | Dark night of the soul vs depression: how to tell the difference (and when to get help) | dark night of the soul vs depression | done | dark-night-of-the-soul-vs-depression |
 | 2026-12-15 | am | Jung’s 12 archetypes: complete list with meanings and examples | jung archetypes list | todo | |
 | 2026-12-15 | pm | Synchronicity: Carl Jung’s meaning and its spiritual meaning | synchronicity meaning / spiritual meaning | todo | |
 | 2026-12-16 | am | Carl Jung books in reading order: where beginners should start | carl jung books reading order | todo | |
