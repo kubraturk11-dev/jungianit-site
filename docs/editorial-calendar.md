@@ -17,8 +17,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-14 | pm | Dark night of the soul vs depression: how to tell the difference (and when to get help) | dark night of the soul vs depression | done | dark-night-of-the-soul-vs-depression |
 | 2026-12-15 | am | Jung’s 12 archetypes: complete list with meanings and examples | jung archetypes list | done | jung-archetypes-list-meanings |
 | 2026-12-15 | pm | Synchronicity: Carl Jung’s meaning and its spiritual meaning | synchronicity meaning / spiritual meaning | done | synchronicity-meaning-carl-jung |
-| 2026-12-16 | am | Carl Jung books in reading order: where beginners should start | carl jung books reading order | todo | |
-| 2026-12-16 | pm | Who was Carl Jung? His life and key ideas in 10 minutes | who was carl jung / carl jung kimdir | todo | |
+| 2026-12-16 | am | Carl Jung books in reading order: where beginners should start | carl jung books reading order | done | carl-jung-books-reading-order |
+| 2026-12-16 | pm | Who was Carl Jung? His life and key ideas in 10 minutes | who was carl jung / carl jung kimdir | done | who-was-carl-jung-life-ideas |
 | 2026-12-17 | am | (already written) The Persona: wearing the mask without becoming it | jung persona | done | the-persona-and-the-mask |
 | 2026-12-17 | pm | The collective unconscious explained simply, with examples | collective unconscious explained | todo | |
 | 2026-12-18 | am | *Aion* ch.3 — Anima and animus: meaning and integration | anima animus jung | todo | |
