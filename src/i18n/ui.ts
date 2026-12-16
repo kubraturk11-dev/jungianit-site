@@ -45,10 +45,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'About', title: 'The unconscious is not a mystery. It’s a map.', body: 'The shadow isn’t something to fear. It’s the part of you that has been waiting to be integrated.', body2: 'Through depth work, we don’t fix you. We complete you.' },
     marquee: ['Shadow', 'Persona', 'Anima', 'Animus', 'Self', 'Individuation', 'Archetypes', 'Dreams', 'Collective unconscious'],
     quotes: [
-      { text: 'Until you make the unconscious conscious, it will direct your life and you will call it fate.' },
+      { text: 'When an inner situation is not made conscious, it happens outside, as fate.' },
       { text: 'Who looks outside, dreams; who looks inside, awakes.' },
       { text: 'One does not become enlightened by imagining figures of light, but by making the darkness conscious.' },
-      { text: 'The privilege of a lifetime is to become who you truly are.' },
     ],
     program: { label: 'Awakening Program', title: 'Free entry. Real depth.', lead: 'Five stages through the layers of the psyche — from rupture to wholeness.', modules: [
       { name: 'Dark Night of the Soul', text: 'The moment of rupture and the call to self-observation.' },
@@ -79,10 +78,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'Hakkında', title: 'Bilinçdışı bir gizem değil. Bir harita.', body: 'Gölge korkulacak bir şey değil. Senin bütünleşmeyi bekleyen parçan.', body2: 'Derinlik çalışmasında seni düzeltmeyiz. Seni tamamlarız.' },
     marquee: ['Gölge', 'Persona', 'Anima', 'Animus', 'Kendilik', 'Bireyleşme', 'Arketipler', 'Rüyalar', 'Kolektif bilinçdışı'],
     quotes: [
-      { text: 'Bilinçdışını bilinçli kılmadıkça, o hayatını yönetecek ve sen ona kader diyeceksin.' },
+      { text: 'İçsel bir durum bilinçli kılınmadığında, dışarıda kader olarak gerçekleşir.' },
       { text: 'Dışarıya bakan rüya görür; içeriye bakan uyanır.' },
       { text: 'Kişi ışık figürleri hayal ederek aydınlanmaz, karanlığı bilinçli kılarak aydınlanır.' },
-      { text: 'Hayatın ayrıcalığı, gerçekte kim olduğun hâline gelmektir.' },
     ],
     program: { label: 'Uyanış Programı', title: 'Ücretsiz giriş. Gerçek derinlik.', lead: 'Psişenin katmanlarında beş aşama — kırılmadan bütünlüğe.', modules: [
       { name: 'Ruhun Karanlık Gecesi', text: 'Kırılma anı ve kendini gözlemlemeye çağrı.' },
@@ -113,10 +111,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'Über', title: 'Das Unbewusste ist kein Rätsel. Es ist eine Landkarte.', body: 'Der Schatten ist nichts, wovor man sich fürchten muss. Er ist der Teil von dir, der darauf wartet, integriert zu werden.', body2: 'In der Tiefenarbeit reparieren wir dich nicht. Wir vervollständigen dich.' },
     marquee: ['Schatten', 'Persona', 'Anima', 'Animus', 'Selbst', 'Individuation', 'Archetypen', 'Träume', 'Kollektives Unbewusstes'],
     quotes: [
-      { text: 'Solange du das Unbewusste nicht bewusst machst, wird es dein Leben lenken und du wirst es Schicksal nennen.' },
+      { text: 'Wenn eine innere Situation nicht bewusst gemacht wird, geschieht sie außen, als Schicksal.' },
       { text: 'Wer nach außen schaut, träumt; wer nach innen schaut, erwacht.' },
       { text: 'Man wird nicht erleuchtet, indem man sich Lichtgestalten vorstellt, sondern indem man die Dunkelheit bewusst macht.' },
-      { text: 'Das Privileg eines Lebens ist es, der zu werden, der man wirklich ist.' },
     ],
     program: { label: 'Erweckungsprogramm', title: 'Freier Zugang. Echte Tiefe.', lead: 'Fünf Stufen durch die Schichten der Psyche — vom Bruch zur Ganzheit.', modules: [
       { name: 'Dunkle Nacht der Seele', text: 'Der Moment des Bruchs und der Ruf zur Selbstbeobachtung.' },
@@ -147,10 +144,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'À propos', title: 'L’inconscient n’est pas un mystère. C’est une carte.', body: 'L’ombre n’est pas à craindre. C’est la part de toi qui attend d’être intégrée.', body2: 'Dans le travail en profondeur, on ne te répare pas. On te complète.' },
     marquee: ['Ombre', 'Persona', 'Anima', 'Animus', 'Soi', 'Individuation', 'Archétypes', 'Rêves', 'Inconscient collectif'],
     quotes: [
-      { text: 'Tant que l’inconscient ne sera pas rendu conscient, il dirigera ta vie et tu appelleras cela le destin.' },
+      { text: 'Quand une situation intérieure n’est pas rendue consciente, elle se produit au-dehors, comme un destin.' },
       { text: 'Qui regarde à l’extérieur rêve ; qui regarde à l’intérieur s’éveille.' },
       { text: 'On ne devient pas illuminé en imaginant des figures de lumière, mais en rendant l’obscurité consciente.' },
-      { text: 'Le privilège d’une vie est de devenir qui l’on est vraiment.' },
     ],
     program: { label: 'Programme d’éveil', title: 'Accès libre. Vraie profondeur.', lead: 'Cinq étapes à travers les couches de la psyché — de la rupture à la plénitude.', modules: [
       { name: 'La nuit obscure de l’âme', text: 'Le moment de rupture et l’appel à l’auto-observation.' },
@@ -181,10 +177,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'Sobre', title: 'O inconsciente não é um mistério. É um mapa.', body: 'A sombra não é algo a temer. É a parte de ti que espera ser integrada.', body2: 'No trabalho profundo não te consertamos. Completamos-te.' },
     marquee: ['Sombra', 'Persona', 'Anima', 'Animus', 'Si-mesmo', 'Individuação', 'Arquétipos', 'Sonhos', 'Inconsciente coletivo'],
     quotes: [
-      { text: 'Até tornares consciente o inconsciente, ele dirigirá a tua vida e tu chamar-lhe-ás destino.' },
+      { text: 'Quando uma situação interior não é tornada consciente, ela acontece fora, como destino.' },
       { text: 'Quem olha para fora sonha; quem olha para dentro desperta.' },
       { text: 'Ninguém se ilumina imaginando figuras de luz, mas tornando consciente a escuridão.' },
-      { text: 'O privilégio de uma vida é tornar-se quem realmente se é.' },
     ],
     program: { label: 'Programa de Despertar', title: 'Entrada gratuita. Profundidade real.', lead: 'Cinco etapas pelas camadas da psique — da rutura à totalidade.', modules: [
       { name: 'A Noite Escura da Alma', text: 'O momento de rutura e o chamado à auto-observação.' },
@@ -215,10 +210,9 @@ export const ui: Record<Lang, Dict> = {
     about: { label: 'Sobre mí', title: 'El inconsciente no es un misterio. Es un mapa.', body: 'La sombra no es algo que temer. Es la parte de ti que espera ser integrada.', body2: 'En el trabajo profundo no te arreglamos. Te completamos.' },
     marquee: ['Sombra', 'Persona', 'Ánima', 'Ánimus', 'Sí-mismo', 'Individuación', 'Arquetipos', 'Sueños', 'Inconsciente colectivo'],
     quotes: [
-      { text: 'Hasta que no hagas consciente lo inconsciente, este dirigirá tu vida y lo llamarás destino.' },
+      { text: 'Cuando una situación interior no se hace consciente, sucede afuera, como destino.' },
       { text: 'Quien mira hacia fuera, sueña; quien mira hacia dentro, despierta.' },
       { text: 'Uno no se ilumina imaginando figuras de luz, sino haciendo consciente la oscuridad.' },
-      { text: 'El privilegio de una vida es llegar a ser quien realmente eres.' },
     ],
     program: { label: 'Programa de Despertar', title: 'Entrada gratuita. Profundidad real.', lead: 'Cinco etapas a través de las capas de la psique — de la ruptura a la totalidad.', modules: [
       { name: 'La Noche Oscura del Alma', text: 'El momento de ruptura y la llamada a la auto-observación.' },

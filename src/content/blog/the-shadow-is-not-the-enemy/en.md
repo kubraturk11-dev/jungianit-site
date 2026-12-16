@@ -7,9 +7,9 @@ tags: ["shadow"]
 
 Most of us meet our shadow first as an irritation: the colleague we cannot stand, the trait in our partner that makes us flinch. Jung noticed that the intensity of the reaction is the clue. What we fiercely reject outside is often what we have exiled inside.
 
-> Until you make the unconscious conscious, it will direct your life and you will call it fate.
+> When an inner situation is not made conscious, it happens outside, as fate.
 >
-> — C.G. Jung
+> — C.G. Jung, *Aion*, §126
 
 Shadow work is not about becoming darker. It is about becoming whole. The anger you were never allowed to feel may carry your capacity to set boundaries. The ambition you were told was selfish may carry your vitality.
 

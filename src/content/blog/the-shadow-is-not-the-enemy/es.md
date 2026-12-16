@@ -7,9 +7,9 @@ tags: ["shadow"]
 
 La mayoría conocemos primero nuestra sombra como irritación: el compañero que no soportamos, el rasgo de la pareja que nos hace estremecer. Jung notó que la intensidad de la reacción es la pista. Lo que rechazamos con fuerza afuera suele ser lo que hemos exiliado adentro.
 
-> Hasta que no hagas consciente lo inconsciente, este dirigirá tu vida y lo llamarás destino.
+> Cuando una situación interior no se hace consciente, sucede afuera, como destino.
 >
-> — C.G. Jung
+> — C.G. Jung, *Aion*, §126
 
 El trabajo con la sombra no consiste en volverse más oscuro, sino entero. La ira que nunca te permitieron sentir puede guardar tu capacidad de poner límites. La ambición que te dijeron que era egoísta puede guardar tu vitalidad.
 

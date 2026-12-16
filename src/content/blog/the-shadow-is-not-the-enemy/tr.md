@@ -7,9 +7,9 @@ tags: ["shadow"]
 
 Çoğumuz gölgemizle ilk kez bir rahatsızlık olarak karşılaşırız: tahammül edemediğimiz bir iş arkadaşı, partnerimizde bizi irkilten bir özellik. Jung, tepkinin yoğunluğunun bir ipucu olduğunu fark etti. Dışarıda şiddetle reddettiğimiz şey, çoğu zaman içeride sürgüne gönderdiğimiz şeydir.
 
-> Bilinçdışını bilinçli kılmadıkça, o hayatını yönetecek ve sen ona kader diyeceksin.
+> İçsel bir durum bilinçli kılınmadığında, dışarıda kader olarak gerçekleşir.
 >
-> — C.G. Jung
+> — C.G. Jung, *Aion*, §126
 
 Gölge çalışması daha karanlık olmak değil, bütün olmaktır. Hissetmene hiç izin verilmeyen öfke, sınır koyma kapasiteni taşıyor olabilir. Bencillik dendiği için bastırdığın hırs, canlılığını taşıyor olabilir.
 
