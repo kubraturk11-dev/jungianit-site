@@ -1,0 +1,75 @@
+---
+// Cookie banner. Google Analytics is not requested at all until "Accept".
+import { consent } from '../i18n/consent';
+import { GA_ID } from '../lib/analytics';
+import type { Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const c = consent[Astro.props.lang];
+---
+<section class="consent" id="consent" data-ga={GA_ID} aria-label={c.title} hidden>
+  <p>{c.text}</p>
+  <div class="actions">
+    <button type="button" data-consent="denied">{c.decline}</button>
+    <button type="button" data-consent="granted">{c.accept}</button>
+  </div>
+</section>
+
+<script>
+  const KEY = 'analytics-consent';
+  const box = document.getElementById('consent')!;
+  const id = box.dataset.ga!;
+  const w = window as unknown as Record<string, unknown> & { dataLayer?: unknown[] };
+  let loaded = false;
+
+  const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+  const save = (v: string) => { try { localStorage.setItem(KEY, v); } catch { /* storage blocked: ask again next time */ } };
+
+  function start() {
+    w[`ga-disable-${id}`] = false;
+    if (loaded) return;
+    loaded = true;
+    const layer = (w.dataLayer ??= []);
+    // gtag.js only understands the raw `arguments` object, not an array.
+    const gtag: (...args: unknown[]) => void = function () { layer.push(arguments); };
+    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    gtag('js', new Date());
+    gtag('config', id);
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+    document.head.append(s);
+  }
+
+  function stop() {
+    w[`ga-disable-${id}`] = true;
+    const host = location.hostname.split('.');
+    const domains = ['', ...host.map((_, i) => `; domain=.${host.slice(i).join('.')}`)];
+    for (const name of document.cookie.split('; ').map((x) => x.split('=')[0]).filter((n) => n === '_ga' || n.startsWith('_ga_')))
+      for (const d of domains) document.cookie = `${name}=; path=/; max-age=0${d}`;
+  }
+
+  const choice = read();
+  if (choice === 'granted') start();
+  else if (choice !== 'denied') box.hidden = false;
+
+  box.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach((b) => b.addEventListener('click', () => {
+    const v = b.dataset.consent!;
+    save(v);
+    box.hidden = true;
+    if (v === 'granted') start(); else stop();
+  }));
+  document.getElementById('consent-open')?.addEventListener('click', () => {
+    box.hidden = false;
+    box.querySelector('button')?.focus();
+  });
+</script>
+
+<style>
+  .consent { position: fixed; z-index: 60; left: 1rem; bottom: 1rem; width: min(26rem, calc(100vw - 2rem)); padding: 1.3rem 1.4rem; background: var(--ink-2); border: 1px solid rgba(201,168,76,.35); box-shadow: 0 1rem 3rem rgba(0,0,0,.5); font-size: .9rem; line-height: 1.6; }
+  .consent[hidden] { display: none; }
+  .consent p { margin: 0 0 1rem; }
+  .actions { display: flex; gap: .7rem; }
+  .actions button { flex: 1; padding: .65rem .8rem; background: none; border: 1px solid var(--gold); color: var(--gold-2); font: inherit; cursor: pointer; transition: background .3s, color .3s; }
+  .actions button:hover, .actions button:focus-visible { background: var(--gold); color: var(--ink); }
+</style>

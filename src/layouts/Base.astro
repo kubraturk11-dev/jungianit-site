@@ -1,7 +1,10 @@
 ---
 import { u, abs, INSTAGRAM_URL, INSTAGRAM_HANDLE } from '../lib/url';
 import InstagramIcon from '../components/InstagramIcon.astro';
+import Consent from '../components/Consent.astro';
 import { social } from '../i18n/social';
+import { consent } from '../i18n/consent';
+import { GA_ID } from '../lib/analytics';
 import '../styles/global.css';
 import { languages, langs, ui, locales, type Lang } from '../i18n/ui';
 
@@ -76,9 +79,11 @@ const year = new Date().getFullYear();
       <p>© {year} · {t.footer.line}</p>
       <a class="ig" href={INSTAGRAM_URL} target="_blank" rel="me noopener"><InstagramIcon /> @{INSTAGRAM_HANDLE}</a>
       <a class="rss" href={u(`/${lang}/rss.xml`)}>{s.rss}</a>
+      {GA_ID && <button class="cookies" id="consent-open" type="button">{consent[lang].settings}</button>}
       <p class="langs">{langs.map((l) => <a href={u(`/${l}/${path}`)}>{l.toUpperCase()}</a>)}</p>
     </div>
   </footer>
+  {GA_ID && <Consent lang={lang} />}
 
   <script>
     // scroll reveal
@@ -140,6 +145,8 @@ const year = new Date().getFullYear();
   .foot-in p { margin: 0; }
   .ig, .rss { display: inline-flex; align-items: center; gap: .5rem; color: var(--gold); letter-spacing: .05em; }
   .ig:hover, .rss:hover { color: var(--gold-2); }
+  .cookies { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+  .cookies:hover { color: var(--gold); }
   .nav-ig { color: var(--gold); display: grid; place-items: center; transition: transform .4s var(--ease), color .3s; }
   .nav-ig:hover { color: var(--gold-2); transform: rotate(-12deg) scale(1.1); }
   @media (max-width: 900px) { .nav-ig { margin-left: auto; } .lang { margin-left: 0 !important; } }
