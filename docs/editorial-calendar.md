@@ -23,8 +23,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-17 | pm | The collective unconscious explained simply, with examples | collective unconscious explained | done | collective-unconscious-explained-examples |
 | 2026-12-18 | am | *Aion* ch.3 — Anima and animus: meaning and integration | anima animus jung | done | anima-animus-jung-aion-chapter-3 |
 | 2026-12-18 | pm | Individuation: Jung’s process of becoming whole, stage by stage | individuation process jung | done | individuation-process-jung-stages |
-| 2026-12-19 | am | Carl Jung quotes about the shadow — what they really mean | carl jung quotes shadow | todo | |
-| 2026-12-19 | pm | Synchronicity between two people and repeating numbers (11:11): a Jungian view | synchronicity between two people | todo | |
+| 2026-12-19 | am | Carl Jung quotes about the shadow — what they really mean | carl jung quotes shadow | done | carl-jung-quotes-shadow-meaning |
+| 2026-12-19 | pm | Synchronicity between two people and repeating numbers (11:11): a Jungian view | synchronicity between two people | done | synchronicity-between-two-people-11-11 |
 | 2026-12-20 | am | The Red Book (Liber Novus): what Jung’s secret book is about | carl jung red book | todo | |
 | 2026-12-20 | pm | *Man and His Symbols* summary: Jung’s most accessible book | man and his symbols summary | todo | |
 | 2026-12-21 | am | Jungian psychology: the core concepts in one guide | jungian psychology | todo | |
