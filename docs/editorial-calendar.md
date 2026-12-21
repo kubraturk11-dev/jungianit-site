@@ -29,8 +29,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-20 | pm | *Man and His Symbols* summary: Jung’s most accessible book | man and his symbols summary | done | man-and-his-symbols-summary |
 | 2026-12-21 | am | Jungian psychology: the core concepts in one guide | jungian psychology | done | jungian-psychology-core-concepts |
 | 2026-12-21 | pm | Carl Jung and spirituality: God-image, religion and the Self | carl jung spirituality | done | carl-jung-spirituality-religion-self |
-| 2026-12-22 | am | Feminine archetypes in Jungian psychology | feminine archetypes jung | todo | |
-| 2026-12-22 | pm | Jungian dream interpretation: how to understand your dreams | jungian dream interpretation | todo | |
+| 2026-12-22 | am | Feminine archetypes in Jungian psychology | feminine archetypes jung | done | feminine-archetypes-jungian-psychology |
+| 2026-12-22 | pm | Jungian dream interpretation: how to understand your dreams | jungian dream interpretation | done | jungian-dream-interpretation-guide |
 | 2026-12-23 | am | *Aion* ch.1 deeper — ego vs. Self | ego and self jung | todo | |
 | 2026-12-23 | pm | Jungian therapy: what it is and what to expect | jungian therapy | todo | |
 | 2026-12-24 | am | Spiritual awakening or dark night of the soul? A Jungian map | spiritual awakening dark night of the soul | todo | |
