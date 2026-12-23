@@ -33,8 +33,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-22 | pm | Jungian dream interpretation: how to understand your dreams | jungian dream interpretation | done | jungian-dream-interpretation-guide |
 | 2026-12-23 | am | *Aion* ch.1 deeper — ego vs. Self | ego and self jung | done | ego-and-self-jung-difference |
 | 2026-12-23 | pm | Jungian therapy: what it is and what to expect | jungian therapy | done | jungian-therapy-what-to-expect |
-| 2026-12-24 | am | Spiritual awakening or dark night of the soul? A Jungian map | spiritual awakening dark night of the soul | todo | |
-| 2026-12-24 | pm | *Aion* chapters 1–4: summary and why it matters today | jung aion summary | todo | |
+| 2026-12-24 | am | Spiritual awakening or dark night of the soul? A Jungian map | spiritual awakening dark night of the soul | done | spiritual-awakening-vs-dark-night |
+| 2026-12-24 | pm | *Aion* chapters 1–4: summary and why it matters today | jung aion summary | done | aion-chapters-1-4-summary |
 | 2026-12-25 | am | *Memories, Dreams, Reflections* summary: Jung’s inner autobiography | memories dreams reflections summary | todo | |
 | 2026-12-25 | pm | Shadow work journal: how to start one and keep going (with safe practices) | shadow work journal | todo | |
 | 2026-12-26 | am | The divine child archetype in myth, Christmas stories and dreams | child archetype jung | todo | |
