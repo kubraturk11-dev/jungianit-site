@@ -35,13 +35,20 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-23 | pm | Jungian therapy: what it is and what to expect | jungian therapy | done | jungian-therapy-what-to-expect |
 | 2026-12-24 | am | Spiritual awakening or dark night of the soul? A Jungian map | spiritual awakening dark night of the soul | done | spiritual-awakening-vs-dark-night |
 | 2026-12-24 | pm | *Aion* chapters 1–4: summary and why it matters today | jung aion summary | done | aion-chapters-1-4-summary |
-| 2026-12-25 | am | *Memories, Dreams, Reflections* summary: Jung’s inner autobiography | memories dreams reflections summary | todo | |
-| 2026-12-25 | pm | Shadow work journal: how to start one and keep going (with safe practices) | shadow work journal | todo | |
+| 2026-12-25 | am | *Memories, Dreams, Reflections* summary: Jung’s inner autobiography | memories dreams reflections summary | done | memories-dreams-reflections-summary |
+| 2026-12-25 | pm | Shadow work journal: how to start one and keep going (with safe practices) | shadow work journal | done | shadow-work-journal-how-to-start |
 | 2026-12-26 | am | The divine child archetype in myth, Christmas stories and dreams | child archetype jung | todo | |
 | 2026-12-26 | pm | Reader question: can a Jungian archetype test really tell you who you are? | jungian archetypes test | todo | |
 | 2026-12-27 | am | *Psychology and Alchemy*: why Jung studied alchemy, explained simply | jung psychology and alchemy | todo | |
 | 2026-12-27 | pm | Carl Jung on death and the afterlife: what he actually said | carl jung death | todo | |
 | 2026-12-28 | am | Masculine archetypes in Jungian psychology (Jung’s own view vs. Moore & Gillette’s king, warrior, magician, lover) | masculine archetypes jung | todo | |
+| 2026-12-28 | pm | Reader question: is shadow work dangerous? Risks, myths and how to stay safe | is shadow work dangerous | todo | |
+| 2026-12-29 | am | The hero's journey through Jung's eyes: the hero archetype in myth and film | hero archetype jung | todo | |
+| 2026-12-29 | pm | St John of the Cross’s poem “The Dark Night”, explained line by line in a Jungian light | dark night of the soul poem | todo | |
+| 2026-12-30 | am | *Answer to Job*: Jung’s most controversial book on God, explained simply | jung answer to job | todo | |
+| 2026-12-30 | pm | Active imagination: how to practise Jung’s technique safely, step by step | active imagination jung | todo | |
+| 2026-12-31 | am | Mandala meaning in Jung: why he drew circles and how to draw your own | jung mandala meaning | todo | |
+| 2026-12-31 | pm | Reader question: is MBTI really Jung? Psychological types, introvert and extravert | jung psychological types | todo | |
 
 ## Theme rules for new rows
 - Rotate: a classic Jung text (*Aion*, *Man and His Symbols*, *Memories, Dreams, Reflections*, *The Red Book*, *Psychology and Alchemy*),
