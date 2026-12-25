@@ -37,8 +37,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-24 | pm | *Aion* chapters 1–4: summary and why it matters today | jung aion summary | done | aion-chapters-1-4-summary |
 | 2026-12-25 | am | *Memories, Dreams, Reflections* summary: Jung’s inner autobiography | memories dreams reflections summary | done | memories-dreams-reflections-summary |
 | 2026-12-25 | pm | Shadow work journal: how to start one and keep going (with safe practices) | shadow work journal | done | shadow-work-journal-how-to-start |
-| 2026-12-26 | am | The divine child archetype in myth, Christmas stories and dreams | child archetype jung | todo | |
-| 2026-12-26 | pm | Reader question: can a Jungian archetype test really tell you who you are? | jungian archetypes test | todo | |
+| 2026-12-26 | am | The divine child archetype in myth, Christmas stories and dreams | child archetype jung | done | divine-child-archetype-jung |
+| 2026-12-26 | pm | Reader question: can a Jungian archetype test really tell you who you are? | jungian archetypes test | done | jungian-archetypes-test-accuracy |
 | 2026-12-27 | am | *Psychology and Alchemy*: why Jung studied alchemy, explained simply | jung psychology and alchemy | todo | |
 | 2026-12-27 | pm | Carl Jung on death and the afterlife: what he actually said | carl jung death | todo | |
 | 2026-12-28 | am | Masculine archetypes in Jungian psychology (Jung’s own view vs. Moore & Gillette’s king, warrior, magician, lover) | masculine archetypes jung | todo | |
