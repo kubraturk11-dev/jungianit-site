@@ -39,8 +39,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-25 | pm | Shadow work journal: how to start one and keep going (with safe practices) | shadow work journal | done | shadow-work-journal-how-to-start |
 | 2026-12-26 | am | The divine child archetype in myth, Christmas stories and dreams | child archetype jung | done | divine-child-archetype-jung |
 | 2026-12-26 | pm | Reader question: can a Jungian archetype test really tell you who you are? | jungian archetypes test | done | jungian-archetypes-test-accuracy |
-| 2026-12-27 | am | *Psychology and Alchemy*: why Jung studied alchemy, explained simply | jung psychology and alchemy | todo | |
-| 2026-12-27 | pm | Carl Jung on death and the afterlife: what he actually said | carl jung death | todo | |
+| 2026-12-27 | am | *Psychology and Alchemy*: why Jung studied alchemy, explained simply | jung psychology and alchemy | done | jung-psychology-and-alchemy |
+| 2026-12-27 | pm | Carl Jung on death and the afterlife: what he actually said | carl jung death | done | carl-jung-death-afterlife |
 | 2026-12-28 | am | Masculine archetypes in Jungian psychology (Jung’s own view vs. Moore & Gillette’s king, warrior, magician, lover) | masculine archetypes jung | todo | |
 | 2026-12-28 | pm | Reader question: is shadow work dangerous? Risks, myths and how to stay safe | is shadow work dangerous | todo | |
 | 2026-12-29 | am | The hero's journey through Jung's eyes: the hero archetype in myth and film | hero archetype jung | todo | |
