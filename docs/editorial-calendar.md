@@ -41,14 +41,21 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-26 | pm | Reader question: can a Jungian archetype test really tell you who you are? | jungian archetypes test | done | jungian-archetypes-test-accuracy |
 | 2026-12-27 | am | *Psychology and Alchemy*: why Jung studied alchemy, explained simply | jung psychology and alchemy | done | jung-psychology-and-alchemy |
 | 2026-12-27 | pm | Carl Jung on death and the afterlife: what he actually said | carl jung death | done | carl-jung-death-afterlife |
-| 2026-12-28 | am | Masculine archetypes in Jungian psychology (Jung’s own view vs. Moore & Gillette’s king, warrior, magician, lover) | masculine archetypes jung | todo | |
-| 2026-12-28 | pm | Reader question: is shadow work dangerous? Risks, myths and how to stay safe | is shadow work dangerous | todo | |
+| 2026-12-28 | am | Masculine archetypes in Jungian psychology (Jung’s own view vs. Moore & Gillette’s king, warrior, magician, lover) | masculine archetypes jung | done | masculine-archetypes-jung-moore-gillette |
+| 2026-12-28 | pm | Reader question: is shadow work dangerous? Risks, myths and how to stay safe | is shadow work dangerous | done | is-shadow-work-dangerous-risks |
 | 2026-12-29 | am | The hero's journey through Jung's eyes: the hero archetype in myth and film | hero archetype jung | todo | |
 | 2026-12-29 | pm | St John of the Cross’s poem “The Dark Night”, explained line by line in a Jungian light | dark night of the soul poem | todo | |
 | 2026-12-30 | am | *Answer to Job*: Jung’s most controversial book on God, explained simply | jung answer to job | todo | |
 | 2026-12-30 | pm | Active imagination: how to practise Jung’s technique safely, step by step | active imagination jung | todo | |
 | 2026-12-31 | am | Mandala meaning in Jung: why he drew circles and how to draw your own | jung mandala meaning | todo | |
 | 2026-12-31 | pm | Reader question: is MBTI really Jung? Psychological types, introvert and extravert | jung psychological types | todo | |
+| 2027-01-01 | am | The puer aeternus: Jung and von Franz on the eternal youth who will not grow up | puer aeternus jung | todo | |
+| 2027-01-01 | pm | Snakes in dreams: what a Jungian reading of snake dreams can show you | snake dream meaning jung | todo | |
+| 2027-01-02 | am | *The Undiscovered Self* summary: Jung on the individual, mass society and religion | jung the undiscovered self | todo | |
+| 2027-01-02 | pm | Reader question: spiritual awakening symptoms, seen through Jung's psychology | spiritual awakening symptoms | todo | |
+| 2027-01-03 | am | *Black Swan* through Jung's eyes: the shadow, the persona and the double on film | black swan jungian analysis | todo | |
+| 2027-01-03 | pm | Projection in psychology: how Jung's idea helps you see your shadow in others | projection jung shadow | todo | |
+| 2027-01-04 | am | The scarab story: Jung's most famous synchronicity and its spiritual meaning | jung scarab synchronicity | todo | |
 
 ## Theme rules for new rows
 - Rotate: a classic Jung text (*Aion*, *Man and His Symbols*, *Memories, Dreams, Reflections*, *The Red Book*, *Psychology and Alchemy*),
