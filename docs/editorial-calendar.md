@@ -47,8 +47,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-29 | pm | St John of the Cross’s poem “The Dark Night”, explained line by line in a Jungian light | dark night of the soul poem | done | dark-night-of-the-soul-poem-explained |
 | 2026-12-30 | am | *Answer to Job*: Jung’s most controversial book on God, explained simply | jung answer to job | done | jung-answer-to-job-explained |
 | 2026-12-30 | pm | Active imagination: how to practise Jung’s technique safely, step by step | active imagination jung | done | active-imagination-jung-how-to |
-| 2026-12-31 | am | Mandala meaning in Jung: why he drew circles and how to draw your own | jung mandala meaning | todo | |
-| 2026-12-31 | pm | Reader question: is MBTI really Jung? Psychological types, introvert and extravert | jung psychological types | todo | |
+| 2026-12-31 | am | Mandala meaning in Jung: why he drew circles and how to draw your own | jung mandala meaning | done | jung-mandala-meaning-how-to-draw |
+| 2026-12-31 | pm | Reader question: is MBTI really Jung? Psychological types, introvert and extravert | jung psychological types | done | jung-psychological-types-mbti |
 | 2027-01-01 | am | The puer aeternus: Jung and von Franz on the eternal youth who will not grow up | puer aeternus jung | todo | |
 | 2027-01-01 | pm | Snakes in dreams: what a Jungian reading of snake dreams can show you | snake dream meaning jung | todo | |
 | 2027-01-02 | am | *The Undiscovered Self* summary: Jung on the individual, mass society and religion | jung the undiscovered self | todo | |
