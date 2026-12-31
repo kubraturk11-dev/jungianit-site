@@ -49,13 +49,20 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2026-12-30 | pm | Active imagination: how to practise Jung’s technique safely, step by step | active imagination jung | done | active-imagination-jung-how-to |
 | 2026-12-31 | am | Mandala meaning in Jung: why he drew circles and how to draw your own | jung mandala meaning | done | jung-mandala-meaning-how-to-draw |
 | 2026-12-31 | pm | Reader question: is MBTI really Jung? Psychological types, introvert and extravert | jung psychological types | done | jung-psychological-types-mbti |
-| 2027-01-01 | am | The puer aeternus: Jung and von Franz on the eternal youth who will not grow up | puer aeternus jung | todo | |
-| 2027-01-01 | pm | Snakes in dreams: what a Jungian reading of snake dreams can show you | snake dream meaning jung | todo | |
+| 2027-01-01 | am | The puer aeternus: Jung and von Franz on the eternal youth who will not grow up | puer aeternus jung | done | puer-aeternus-jung-eternal-youth |
+| 2027-01-01 | pm | Snakes in dreams: what a Jungian reading of snake dreams can show you | snake dream meaning jung | done | snake-dream-meaning-jung |
 | 2027-01-02 | am | *The Undiscovered Self* summary: Jung on the individual, mass society and religion | jung the undiscovered self | todo | |
 | 2027-01-02 | pm | Reader question: spiritual awakening symptoms, seen through Jung's psychology | spiritual awakening symptoms | todo | |
 | 2027-01-03 | am | *Black Swan* through Jung's eyes: the shadow, the persona and the double on film | black swan jungian analysis | todo | |
 | 2027-01-03 | pm | Projection in psychology: how Jung's idea helps you see your shadow in others | projection jung shadow | todo | |
 | 2027-01-04 | am | The scarab story: Jung's most famous synchronicity and its spiritual meaning | jung scarab synchronicity | todo | |
+| 2027-01-04 | pm | Reader question: dreaming of water, the sea or a flood — what Jung saw in water dreams | water dream meaning jung | todo | |
+| 2027-01-05 | am | *Symbols of Transformation*: the book that ended Jung's friendship with Freud | jung symbols of transformation | todo | |
+| 2027-01-05 | pm | The trickster archetype in Jung: from myth to the inner saboteur | trickster archetype jung | todo | |
+| 2027-01-06 | am | Epiphany and the inner guide: the wise old man archetype and Jung's Philemon | wise old man archetype jung | todo | |
+| 2027-01-06 | pm | Shadow work exercises: 7 practical exercises for everyday life (safely) | shadow work exercises | todo | |
+| 2027-01-07 | am | *Spirited Away* through Jung's eyes: individuation, the lost name and the spirit world | spirited away jungian analysis | todo | |
+| 2027-01-07 | pm | Reader question: what is a complex in Jung's psychology? Mother and father complexes explained | jung complex theory | todo | |
 
 ## Theme rules for new rows
 - Rotate: a classic Jung text (*Aion*, *Man and His Symbols*, *Memories, Dreams, Reflections*, *The Red Book*, *Psychology and Alchemy*),
