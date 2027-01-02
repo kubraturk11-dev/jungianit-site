@@ -53,8 +53,8 @@ When fewer than 7 `todo` rows remain, it appends 7 new rows (see "Theme rules" a
 | 2027-01-01 | pm | Snakes in dreams: what a Jungian reading of snake dreams can show you | snake dream meaning jung | done | snake-dream-meaning-jung |
 | 2027-01-02 | am | *The Undiscovered Self* summary: Jung on the individual, mass society and religion | jung the undiscovered self | done | jung-the-undiscovered-self-summary |
 | 2027-01-02 | pm | Reader question: spiritual awakening symptoms, seen through Jung's psychology | spiritual awakening symptoms | done | spiritual-awakening-symptoms-jung |
-| 2027-01-03 | am | *Black Swan* through Jung's eyes: the shadow, the persona and the double on film | black swan jungian analysis | todo | |
-| 2027-01-03 | pm | Projection in psychology: how Jung's idea helps you see your shadow in others | projection jung shadow | todo | |
+| 2027-01-03 | am | *Black Swan* through Jung's eyes: the shadow, the persona and the double on film | black swan jungian analysis | done | black-swan-jungian-analysis-shadow |
+| 2027-01-03 | pm | Projection in psychology: how Jung's idea helps you see your shadow in others | projection jung shadow | done | projection-psychology-jung-shadow |
 | 2027-01-04 | am | The scarab story: Jung's most famous synchronicity and its spiritual meaning | jung scarab synchronicity | todo | |
 | 2027-01-04 | pm | Reader question: dreaming of water, the sea or a flood — what Jung saw in water dreams | water dream meaning jung | todo | |
 | 2027-01-05 | am | *Symbols of Transformation*: the book that ended Jung's friendship with Freud | jung symbols of transformation | todo | |
